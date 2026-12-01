@@ -1,0 +1,358 @@
+{
+ "query_date": "2026-11-18",
+ "source": "lista Explore > Stops dell'app del museo (screenshot)",
+ "misura": "parole della voce intera in testo semplice (caratteri senza spazi per ja/zh/ko)",
+ "stops": [
+  {
+   "artist": "Lucas van Leyden",
+   "title": "Self-Portrait",
+   "date": "",
+   "qid": "Q57732387",
+   "note": "",
+   "articles": {},
+   "inv": "GG 160"
+  },
+  {
+   "artist": "Joachim Antoniszoon Wtewael",
+   "title": "The Wedding of Peleus and Thetis",
+   "date": "1602",
+   "qid": "Q117226068",
+   "note": "",
+   "articles": {},
+   "inv": "GG 174"
+  },
+  {
+   "artist": "Jan van Goyen",
+   "title": "Dune Landscape",
+   "date": "1631",
+   "qid": "Q56754442",
+   "note": "",
+   "articles": {},
+   "inv": "GG 340"
+  },
+  {
+   "artist": "Willem Claeszoon Heda",
+   "title": "Breakfast Still Life",
+   "date": "1642",
+   "qid": "Q111640812",
+   "note": "su Wikidata GG 802 e' datato 1636",
+   "articles": {},
+   "inv": "GG 802"
+  },
+  {
+   "artist": "Johannes Vermeer",
+   "title": "The Girl with the Wine Glass",
+   "date": "1658",
+   "qid": "Q1169874",
+   "note": "",
+   "articles": {
+    "arz": {
+     "title": "الفتاه مع كاس النبيذ",
+     "len": 38
+    },
+    "avk": {
+     "title": "Yikya is toloye ayikye (trutca ke Vermeer)",
+     "len": 10
+    },
+    "de": {
+     "title": "Das Mädchen mit dem Weinglas",
+     "len": 520
+    },
+    "en": {
+     "title": "The Girl with the Wine Glass",
+     "len": 129
+    },
+    "es": {
+     "title": "Dama con dos caballeros",
+     "len": 269
+    },
+    "eu": {
+     "title": "Andrea bi zaldunekin",
+     "len": 212
+    },
+    "fa": {
+     "title": "دختر جوان با جام می",
+     "len": 79
+    },
+    "fr": {
+     "title": "La Jeune Fille au verre de vin",
+     "len": 602
+    },
+    "he": {
+     "title": "הנערה עם כוס היין",
+     "len": 2588
+    },
+    "hy": {
+     "title": "Գինու գավաթով աղջիկը",
+     "len": 306
+    },
+    "it": {
+     "title": "Due gentiluomini e una fanciulla con bicchiere di vino",
+     "len": 510
+    },
+    "ja": {
+     "title": "女と二人の紳士",
+     "len": 1357
+    },
+    "ko": {
+     "title": "숙녀와 두 신사",
+     "len": 464
+    },
+    "mk": {
+     "title": "Девојката со чашата за вино",
+     "len": 118
+    },
+    "ml": {
+     "title": "ദി ഗേൾ വിത് ദി വൈൻ ഗ്ലാസ്",
+     "len": 105
+    },
+    "nl": {
+     "title": "Dame en twee heren",
+     "len": 349
+    },
+    "pl": {
+     "title": "Dama i dwóch panów",
+     "len": 515
+    },
+    "ro": {
+     "title": "Fata cu un pahar de vin",
+     "len": 130
+    },
+    "ru": {
+     "title": "Девушка с бокалом вина",
+     "len": 366
+    },
+    "sv": {
+     "title": "Flickan med vinglaset",
+     "len": 319
+    },
+    "tr": {
+     "title": "Şarap Bardaklı Kız",
+     "len": 372
+    }
+   },
+   "inv": "GG 316"
+  },
+  {
+   "artist": "Gerard van Honthorst",
+   "title": "The Soldier and the Girl",
+   "date": "c. 1622",
+   "qid": "Q46454578",
+   "note": "",
+   "articles": {},
+   "inv": "GG 178"
+  },
+  {
+   "artist": "Rembrandt",
+   "title": "Landscape with approaching Thunderstorm",
+   "date": "c. 1637/38",
+   "qid": "Q16913186",
+   "note": "",
+   "articles": {
+    "fr": {
+     "title": "Paysage d'orage",
+     "len": 173
+    },
+    "ja": {
+     "title": "嵐の風景",
+     "len": 1201
+    }
+   },
+   "inv": "GG 236"
+  },
+  {
+   "artist": "David Teniers the Younger",
+   "title": "The Alchemist",
+   "date": "c. 1644",
+   "qid": null,
+   "note": "non su Wikidata",
+   "articles": {}
+  },
+  {
+   "artist": "François Boucher",
+   "title": "The Secret Message",
+   "date": "1767",
+   "qid": "Q114354613",
+   "note": "",
+   "articles": {},
+   "inv": "GG 808"
+  },
+  {
+   "artist": "Nicolas de Largillierre",
+   "title": "Portrait of Count Konrad Detlev von Dehn",
+   "date": "1724",
+   "qid": "Q114354630",
+   "note": "elemento senza etichetta (GG 521)",
+   "articles": {},
+   "inv": "GG 521"
+  },
+  {
+   "artist": "Jakob Philipp Hackert",
+   "title": "Italian Landscape",
+   "date": "1793",
+   "qid": null,
+   "note": "non su Wikidata",
+   "articles": {}
+  },
+  {
+   "artist": "Rosso Fiorentino",
+   "title": "The Dying Cleopatra",
+   "date": "c. 1530",
+   "qid": "Q3863239",
+   "note": "",
+   "articles": {
+    "arz": {
+     "title": "كليوباترا تحتضر",
+     "len": 55
+    },
+    "en": {
+     "title": "Death of Cleopatra (Rosso Fiorentino)",
+     "len": 188
+    },
+    "fr": {
+     "title": "La Mort de Cléopâtre (Fiorentino)",
+     "len": 145
+    },
+    "it": {
+     "title": "Morte di Cleopatra (Rosso Fiorentino)",
+     "len": 369
+    }
+   },
+   "inv": "GG 479"
+  },
+  {
+   "artist": "Adam Elsheimer",
+   "title": "Morning Landscape (Aurora)",
+   "date": "c. 1606",
+   "qid": "Q55317435",
+   "note": "",
+   "articles": {
+    "es": {
+     "title": "La Aurora (Elsheimer)",
+     "len": 805
+    }
+   },
+   "inv": "GG 550"
+  },
+  {
+   "artist": "Hans von Aachen",
+   "title": "The Three Graces",
+   "date": "c. 1604",
+   "qid": "Q131156174",
+   "note": "",
+   "articles": {},
+   "inv": "GG 1088"
+  },
+  {
+   "artist": "Lucas Cranach the Elder",
+   "title": "Hercules and Omphale",
+   "date": "1537",
+   "qid": "Q9291479",
+   "note": "",
+   "articles": {
+    "pl": {
+     "title": "Herkules i Omfale (obraz Lucasa Cranacha starszego)",
+     "len": 173
+    }
+   },
+   "inv": "GG 25"
+  },
+  {
+   "artist": "Ludger tom Ring the Younger",
+   "title": "Self-Portrait",
+   "date": "1547",
+   "qid": "Q110098565",
+   "note": "",
+   "articles": {},
+   "inv": "GG 863"
+  },
+  {
+   "artist": "Hans Holbein the Younger",
+   "title": "Portrait of Cyriakus Kale",
+   "date": "1533",
+   "qid": "Q107291654",
+   "note": "",
+   "articles": {},
+   "inv": "GG 18"
+  },
+  {
+   "artist": "Orazio Gentileschi",
+   "title": "The Crowning with Thorns of Christ",
+   "date": "c. 1610/15",
+   "qid": "Q29032809",
+   "note": "",
+   "articles": {
+    "fr": {
+     "title": "Le Couronnement d'épines (Gentileschi)",
+     "len": 163
+    }
+   },
+   "inv": "GG 805"
+  },
+  {
+   "artist": "Palma il Vecchio",
+   "title": "Adam and Eve",
+   "date": "",
+   "qid": "Q117226248",
+   "note": "",
+   "articles": {},
+   "inv": "GG 453"
+  },
+  {
+   "artist": "Rembrandt",
+   "title": "Family Portrait",
+   "date": "c. 1668",
+   "qid": "Q3937684",
+   "note": "",
+   "articles": {
+    "arz": {
+     "title": "بورتريه عيله",
+     "len": 78
+    },
+    "de": {
+     "title": "Familienbildnis (Rembrandt)",
+     "len": 576
+    },
+    "en": {
+     "title": "Portrait of a Family",
+     "len": 166
+    },
+    "fr": {
+     "title": "Portrait de famille (Rembrandt)",
+     "len": 84
+    },
+    "it": {
+     "title": "Ritratto di famiglia (Rembrandt)",
+     "len": 61
+    },
+    "pl": {
+     "title": "Portret rodziny",
+     "len": 313
+    }
+   },
+   "inv": "GG 238"
+  },
+  {
+   "artist": "Peter Paul Rubens",
+   "title": "Judith with the Head of Holofernes",
+   "date": "c. 1616/18",
+   "qid": "Q57728663",
+   "note": "",
+   "articles": {
+    "de": {
+     "title": "Judith mit dem Haupt des Holofernes (Rubens)",
+     "len": 679
+    },
+    "fr": {
+     "title": "Judith avec la tête d'Holopherne (Rubens)",
+     "len": 166
+    },
+    "ja": {
+     "title": "ホロフェルネスの首を持つユディト (ルーベンス)",
+     "len": 1331
+    }
+   },
+   "inv": "GG 87"
+  }
+ ]
+}

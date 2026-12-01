@@ -1,12 +1,13 @@
-"""Dataset pulito di RQ3: una riga per opera valida e una per sessione, con i commenti scritti
+"""Dataset pulito di RQ3: le sessioni usate, con i voti di ogni opera valida, i commenti scritti
 e le trascrizioni delle registrazioni, se ci sono.
 
 Legge tutti gli export online (data/rq3/raw/online_*.json, uniti con collect.merge), le
 esclusioni scritte a mano (data/rq3/exclusions.json), le trascrizioni
 (data/rq3/transcripts.jsonl), i file registrati fuori dall'app (raw/voice/extra.json) e le
 annotazioni scritte dall'operatore (data/rq3/operator.json).
-Scrive in data/rq3/clean/ trials.csv, sessions.csv ed excluded.csv (cosa e' stato tolto e
-perche').
+Scrive data/rq3/visitors.jsonl, una riga per sessione con le sue opere in "trials", senza
+dispositivo, orario e nomi dei file audio; load() lo rilegge come righe piatte. Scrive anche
+data/rq3/excluded.csv (cosa e' stato tolto e perche').
 
 Regole: fuori le sessioni in exclusions.json (prove); fuori le opere saltate col tasto
 dell'app, quelle senza i due voti e quelle con una guida a 0 s di ascolto (saltata prima che ci
@@ -16,8 +17,8 @@ Registrazioni: <session_id>_<n> e' il commento sull'opera n del giro (app 0.6.0)
 le risposte finali. extra.json puo' spostare un file su un'altra sessione (dispositivi
 scambiati) o su un'opera (artwork_id); senza artwork_id va con le risposte finali (registrazioni
 fatte fuori dall'app, note dell'operatore). I file in exclusions.json "voice" sono inutilizzabili:
-restano solo come nota. Una sessione senza opere valide ma con un commento finale resta in
-sessions.csv (trials_valid 0).
+restano solo come nota. Una sessione senza opere valide ma con un commento finale resta nel
+dataset (trials_valid 0).
 
 Operatore: operator.json ha "notes" (pareri riferiti dai visitatori che non volevano essere
 registrati, scritti in italiano: vanno in oral_text_it o final_text_it) e "ratings" (voti di
@@ -34,17 +35,13 @@ from museumbot.rq3_visitors.collect import load_file, merge, validate
 
 RQ3 = ROOT / "data" / "rq3"
 RAW = RQ3 / "raw"
-OUT = RQ3 / "clean"
+DATASET = RQ3 / "visitors.jsonl"
 
-TRIAL_COLS = ["session_id", "day", "device", "lang", "categories", "n_categories", "position",
-              "artwork_id", "personal", "comparison", "personal_guide", "rating_personal",
-              "rating_comparison", "diff", "heard_personal", "heard_comparison",
-              "plays_personal", "plays_comparison", "comment", "oral_file", "oral_text",
-              "oral_text_it", "oral_note", "note"]
-SESSION_COLS = ["session_id", "day", "started_at", "device", "lang", "categories",
-                "category_fit", "trials_valid", "trials_total", "completed", "voice",
-                "final_file", "final_text", "final_text_it", "final_note"]
 EXCLUDED_COLS = ["session_id", "artwork_id", "reason"]
+# campi che non escono dal dataset: possono identificare chi ha partecipato o rimandano agli audio
+PRIVATE = {"device", "started_at", "oral_file", "final_file"}
+# campi di un'opera che stanno gia' nella sessione
+SESSION_KEYS = {"session_id", "day", "lang", "categories", "n_categories"}
 OPERATOR = "annotazione dell'operatore, tradotta dall'inglese: da non citare letteralmente"
 
 
@@ -199,6 +196,38 @@ def build(records: list[dict], exclusions: dict[str, str], transcripts: dict[str
     return trials, sessions, excluded
 
 
+def public(trials: list[dict], sessions: list[dict]) -> list[dict]:
+    """Una riga per sessione con le sue opere, senza i campi in PRIVATE."""
+    by: dict[str, list[dict]] = {}
+    for t in trials:
+        by.setdefault(t["session_id"], []).append(
+            {k: v for k, v in t.items() if k not in PRIVATE | SESSION_KEYS})
+    return [{**{k: v for k, v in s.items() if k not in PRIVATE}, "trials": by.get(s["session_id"], [])}
+            for s in sessions]
+
+
+def load(path: Path = DATASET) -> tuple[list[dict], list[dict]]:
+    """(opere, sessioni) dal dataset: ogni opera riporta i campi della sua sessione."""
+    trials, sessions = [], []
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        s = json.loads(line)
+        sess = {k: v for k, v in s.items() if k != "trials"}
+        sessions.append(sess)
+        cats = s["categories"]
+        base = {k: s[k] for k in ("session_id", "day", "lang", "categories")}
+        base["n_categories"] = len(cats.split("+")) if cats else 0
+        trials += [base | t for t in s["trials"]]
+    return trials, sessions
+
+
+def write_jsonl(path: Path, rows: list[dict]):
+    with open(path, "w", encoding="utf-8") as fh:
+        for r in rows:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
 def load_records(files: list[Path]) -> list[dict]:
     """Sessioni valide di tutti gli export, una per session_id."""
     out = []
@@ -234,7 +263,7 @@ def main():
     ap.add_argument("--transcripts", type=Path, default=RQ3 / "transcripts.jsonl")
     ap.add_argument("--extra", type=Path, default=RAW / "voice" / "extra.json")
     ap.add_argument("--operator", type=Path, default=RQ3 / "operator.json")
-    ap.add_argument("--out", type=Path, default=OUT)
+    ap.add_argument("--out", type=Path, default=DATASET)
     args = ap.parse_args()
     files = args.exports or sorted(RAW.glob("online_*.json"))
     excl = load_json(args.exclusions, {})
@@ -242,10 +271,8 @@ def main():
     trials, sessions, excluded = build(load_records(files), excl.get("sessions", {}),
                                        load_jsonl(args.transcripts), extra, excl.get("voice", {}),
                                        load_json(args.operator, {}))
-    args.out.mkdir(parents=True, exist_ok=True)
-    write_csv(args.out / "trials.csv", trials, TRIAL_COLS)
-    write_csv(args.out / "sessions.csv", sessions, SESSION_COLS)
-    write_csv(args.out / "excluded.csv", excluded, EXCLUDED_COLS)
+    write_jsonl(args.out, public(trials, sessions))
+    write_csv(args.out.parent / "excluded.csv", excluded, EXCLUDED_COLS)
     print(f"export: {len(files)}; sessioni: {len(sessions)}; opere: {len(trials)}; "
           f"escluse: {len(excluded)}; scritto in {args.out}")
 

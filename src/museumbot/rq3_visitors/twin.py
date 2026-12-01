@@ -1,6 +1,6 @@
 """Gemello LLM di RQ3: GLM-5.3 rifa le prove dei visitatori con la loro persona.
 
-Per ogni prova del dataset pulito (data/rq3/clean/trials.csv) il modello riceve, nella lingua
+Per ogni prova del dataset dei visitatori (data/rq3/visitors.jsonl) il modello riceve, nella lingua
 della sessione, le descrizioni scelte dal visitatore nell'app (nell'ordine di scelta, con il
 voto di aderenza 1-7) e i due testi dell'opera (testo di Gemma e testo del museo accorciato),
 chiamati Guida 1 e Guida 2. Risponde con la domanda a voce dell'app e un voto 1-7 per guida.
@@ -10,7 +10,6 @@ Due ordini per prova: `visitor` (quello che ha avuto il visitatore) e `reversed`
 Scrive data/rq3/twin.jsonl in append-only con chiave (session_id, artwork_id, mode, order).
 """
 import argparse
-import csv
 import json
 import re
 import threading
@@ -20,6 +19,7 @@ import requests
 
 from museumbot.common.config import ROOT, ollama_key
 from museumbot.rq2_judge.judge import MODEL, PRICE, TokenBudget, judge_one
+from museumbot.rq3_visitors.dataset import load
 
 RQ3 = ROOT / "data" / "rq3"
 OUT = RQ3 / "twin.jsonl"
@@ -147,11 +147,6 @@ def load_texts() -> tuple[dict, dict, dict]:
     return gen, museum, titles
 
 
-def read_csv(path) -> list[dict]:
-    with open(path, newline="") as f:
-        return list(csv.DictReader(f))
-
-
 def build_jobs(trials, sessions, app, gen, museum, titles) -> list[dict]:
     """Una richiesta per prova, modo e ordine, con i messaggi gia' pronti."""
     sess = {s["session_id"]: s for s in sessions}
@@ -194,8 +189,8 @@ def main() -> None:
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
 
-    trials = read_csv(RQ3 / "clean" / "trials.csv")[: args.limit]
-    sessions = read_csv(RQ3 / "clean" / "sessions.csv")
+    trials, sessions = load()
+    trials = trials[: args.limit]
     app = json.loads((ROOT / "rq3_app" / "texts.json").read_text())
     jobs = build_jobs(trials, sessions, app, *load_texts())
     done = read_done()

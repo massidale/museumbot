@@ -1,0 +1,52 @@
+[
+  {
+    "id": "portrait-of-a-family",
+    "qid": "Q3937684",
+    "image": "img/portrait-of-a-family.jpg",
+    "title": {
+      "en": "Portrait of a Family",
+      "de": "Familienbildnis"
+    },
+    "artist": "Rembrandt"
+  },
+  {
+    "id": "the-girl-with-the-wine-glass",
+    "qid": "Q1169874",
+    "image": "img/the-girl-with-the-wine-glass.jpg",
+    "title": {
+      "en": "The Girl with the Wine Glass",
+      "de": "Das Mädchen mit dem Weinglas"
+    },
+    "artist": "Johannes Vermeer"
+  },
+  {
+    "id": "judith-with-the-head-of-holofernes",
+    "qid": "Q57728663",
+    "image": "img/judith-with-the-head-of-holofernes.jpg",
+    "title": {
+      "en": "Judith with the Head of Holofernes",
+      "de": "Judith mit dem Haupt des Holofernes"
+    },
+    "artist": "Peter Paul Rubens"
+  },
+  {
+    "id": "the-dying-cleopatra",
+    "qid": "Q3863239",
+    "image": "img/the-dying-cleopatra.jpg",
+    "title": {
+      "en": "The Dying Cleopatra",
+      "de": "Die sterbende Kleopatra"
+    },
+    "artist": "Rosso Fiorentino"
+  },
+  {
+    "id": "aurora",
+    "qid": "Q55317435",
+    "image": "img/aurora.jpg",
+    "title": {
+      "en": "Aurora",
+      "de": "Aurora"
+    },
+    "artist": "Adam Elsheimer"
+  }
+]

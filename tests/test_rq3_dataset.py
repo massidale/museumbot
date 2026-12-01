@@ -1,3 +1,5 @@
+import json
+
 from museumbot.rq3_visitors import dataset
 
 
@@ -113,3 +115,22 @@ def test_build_annotazioni_e_voti_dell_operatore():
     assert (by["s1"]["final_text_it"], by["s1"]["final_note"]) == ("in generale", dataset.OPERATOR)
     assert by["s2"]["trials_valid"] == 0 and by["s2"]["final_text_it"] == "solo a voce"
     assert by["s3"]["final_note"] == dataset.OPERATOR
+
+
+def test_public_e_load_tornano_alle_stesse_righe(tmp_path):
+    recs = [_rec("s1", [_trial(0, "a"), _trial(1, "b")], voice={"skipped": True}),
+            _rec("s2", [_trial(0, "a", ratings=(None, None))])]
+    transcripts = {"s1_1.m4a": {"file": "s1_1.m4a", "text": "Gut", "text_it": "Bene"},
+                   "s2.m4a": {"file": "s2.m4a", "text": "Nein", "text_it": "No"}}
+    trials, sessions, _ = dataset.build(recs, {}, transcripts, {})
+    rows = dataset.public(trials, sessions)
+    text = json.dumps(rows)
+    for private in ("ipad", "2026-11-20T10:00:00Z", ".m4a"):
+        assert private not in text
+    assert [len(r["trials"]) for r in rows] == [2, 0]
+    path = tmp_path / "visitors.jsonl"
+    dataset.write_jsonl(path, rows)
+    t2, s2 = dataset.load(path)
+    strip = lambda xs: [{k: v for k, v in x.items() if k not in dataset.PRIVATE} for x in xs]
+    assert t2 == strip(trials)
+    assert s2 == strip(sessions)

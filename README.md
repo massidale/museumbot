@@ -38,7 +38,11 @@ figures/           plots
 tests/             unit tests
 ```
 
-Visitor data from the museum study is not in the repository.
+The museum study is in `data/rq3/visitors.jsonl`: one line per visitor session that was
+used, with the ratings for each artwork and the comments (written, or spoken and transcribed,
+with an Italian translation). There are no audio recordings, no device names and no times.
+The texts of the museum's own audio guide are not in the repository either, so
+`rq3_visitors.twin` cannot be run from a clone.
 
 ## Setup
 

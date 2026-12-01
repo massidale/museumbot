@@ -1,0 +1,235 @@
+{
+ "query_date": "2026-11-16",
+ "museum_qid": "Q678082",
+ "criterio": "P31 dipinto (Q3305213) con P195 o P276 = Q678082",
+ "paintings": 414,
+ "with_article": [
+  {
+   "qid": "Q1169874",
+   "title": "The Girl with the Wine Glass",
+   "artist": "Johannes Vermeer",
+   "inv": "GG 316",
+   "sitelinks": 22,
+   "langs": [
+    "arz",
+    "avk",
+    "de",
+    "en",
+    "es",
+    "eu",
+    "fa",
+    "fr",
+    "he",
+    "hy",
+    "it",
+    "ja",
+    "mk",
+    "ml",
+    "nl",
+    "pl",
+    "ro",
+    "ru",
+    "sv",
+    "tr",
+    "ko"
+   ],
+   "words_full_article": {
+    "en": 129,
+    "de": 520,
+    "it": 510,
+    "fr": 602
+   },
+   "article_titles": {
+    "en": "The Girl with the Wine Glass",
+    "de": "Das Mädchen mit dem Weinglas",
+    "it": "Due gentiluomini e una fanciulla con bicchiere di vino",
+    "fr": "La Jeune Fille au verre de vin"
+   }
+  },
+  {
+   "qid": "Q2872711",
+   "title": "Self-portrait",
+   "artist": "Giorgione",
+   "inv": "GG 454",
+   "sitelinks": 9,
+   "langs": [
+    "arz",
+    "de",
+    "en",
+    "fr",
+    "he",
+    "it",
+    "ja",
+    "ru"
+   ],
+   "words_full_article": {
+    "en": 110,
+    "de": 686,
+    "it": 233,
+    "fr": 154
+   },
+   "article_titles": {
+    "en": "Self-portrait as David",
+    "de": "Selbstbildnis als David",
+    "it": "Autoritratto come David",
+    "fr": "Autoportrait (Giorgione, Brunswick)"
+   }
+  },
+  {
+   "qid": "Q3937684",
+   "title": "Portrait of a family",
+   "artist": "Rembrandt",
+   "inv": "GG 238",
+   "sitelinks": 7,
+   "langs": [
+    "arz",
+    "de",
+    "en",
+    "fr",
+    "it",
+    "pl"
+   ],
+   "words_full_article": {
+    "en": 166,
+    "de": 576,
+    "it": 61,
+    "fr": 84
+   },
+   "article_titles": {
+    "en": "Portrait of a Family",
+    "de": "Familienbildnis (Rembrandt)",
+    "it": "Ritratto di famiglia (Rembrandt)",
+    "fr": "Portrait de famille (Rembrandt)"
+   }
+  },
+  {
+   "qid": "Q3863239",
+   "title": "Dying Cleopatra",
+   "artist": "Rosso Fiorentino",
+   "inv": "GG 479",
+   "sitelinks": 4,
+   "langs": [
+    "arz",
+    "en",
+    "fr",
+    "it"
+   ],
+   "words_full_article": {
+    "en": 188,
+    "it": 369,
+    "fr": 145
+   },
+   "article_titles": {
+    "en": "Death of Cleopatra (Rosso Fiorentino)",
+    "it": "Morte di Cleopatra (Rosso Fiorentino)",
+    "fr": "La Mort de Cléopâtre (Fiorentino)"
+   }
+  },
+  {
+   "qid": "Q57728663",
+   "title": "Judith with the Head of Holofernes",
+   "artist": "Peter Paul Rubens",
+   "inv": "GG 87",
+   "sitelinks": 4,
+   "langs": [
+    "fr",
+    "ja",
+    "de"
+   ],
+   "words_full_article": {
+    "de": 679,
+    "fr": 166
+   },
+   "article_titles": {
+    "de": "Judith mit dem Haupt des Holofernes (Rubens)",
+    "fr": "Judith avec la tête d'Holopherne (Rubens)"
+   }
+  },
+  {
+   "qid": "Q16913186",
+   "title": "Stormy Landscape",
+   "artist": "Rembrandt",
+   "inv": "GG 236",
+   "sitelinks": 3,
+   "langs": [
+    "fr",
+    "ja"
+   ],
+   "words_full_article": {
+    "fr": 173
+   },
+   "article_titles": {
+    "fr": "Paysage d'orage"
+   }
+  },
+  {
+   "qid": "Q9291479",
+   "title": "Herkules and Omphale",
+   "artist": "Lucas Cranach the Elder",
+   "inv": "GG 25",
+   "sitelinks": 2,
+   "langs": [
+    "pl"
+   ],
+   "words_full_article": {},
+   "article_titles": {}
+  },
+  {
+   "qid": "Q29032809",
+   "title": "Christ  Crowned with Thorns",
+   "artist": "Orazio Gentileschi",
+   "inv": "GG 805",
+   "sitelinks": 2,
+   "langs": [
+    "fr"
+   ],
+   "words_full_article": {
+    "fr": 163
+   },
+   "article_titles": {
+    "fr": "Le Couronnement d'épines (Gentileschi)"
+   }
+  },
+  {
+   "qid": "Q138344448",
+   "title": "Portrait of the Duke of Brunswick",
+   "artist": "Pompeo Batoni",
+   "inv": "",
+   "sitelinks": 2,
+   "langs": [
+    "en",
+    "ru"
+   ],
+   "words_full_article": {
+    "en": 211
+   },
+   "article_titles": {
+    "en": "Portrait of the Duke of Brunswick"
+   }
+  },
+  {
+   "qid": "Q55317435",
+   "title": "Aurora",
+   "artist": "Adam Elsheimer",
+   "inv": "GG 550",
+   "sitelinks": 1,
+   "langs": [
+    "es"
+   ],
+   "words_full_article": {},
+   "article_titles": {}
+  },
+  {
+   "qid": "Q117226105",
+   "title": "Abraham sacrifices the ram instead of Isaac, the Lord renews his promise to Abraham (Genesis 22:13-18)",
+   "artist": "Jan Lievens",
+   "inv": "GG 242",
+   "sitelinks": 1,
+   "langs": [
+    "he"
+   ],
+   "words_full_article": {},
+   "article_titles": {}
+  }
+ ]
+}

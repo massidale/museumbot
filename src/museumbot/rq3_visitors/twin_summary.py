@@ -14,7 +14,8 @@ from collections import Counter, defaultdict
 import numpy as np
 
 from museumbot.common.config import ROOT
-from museumbot.rq3_visitors.summary import by, cluster_ci, describe, load_trials, themes
+from museumbot.rq3_visitors.dataset import load
+from museumbot.rq3_visitors.summary import by, cluster_ci, describe, themes
 from museumbot.rq3_visitors.twin import MODES, ORDERS, OUT as TWIN, RQ3
 
 OUT = ROOT / "results" / "rq3_twin.json"
@@ -27,7 +28,7 @@ def valid_calls(rows: list[dict]) -> dict:
 
 
 def twin_trials(calls: dict, trials: list[dict]) -> dict[str, list[dict]]:
-    """Per modo, prove del gemello (voti medi sui due ordini) nel formato di trials.csv;
+    """Per modo, prove del gemello (voti medi sui due ordini) nel formato delle opere del dataset;
     solo le prove complete, nell'ordine di `trials`."""
     out = {m: [] for m in MODES}
     for t in trials:
@@ -128,7 +129,7 @@ def summarize(calls: dict, trials: list[dict], human_st=(), twin_st=()) -> dict:
 
 
 def main():
-    trials = load_trials(RQ3 / "clean" / "trials.csv")
+    trials, _ = load()
     calls = valid_calls([json.loads(l) for l in TWIN.open()])
     human_st = json.loads((RQ3 / "temi.json").read_text())["affermazioni"]
     twin_st = json.loads((RQ3 / "temi_gemello.json").read_text())["affermazioni"]

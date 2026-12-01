@@ -1,6 +1,6 @@
 """Analisi esplorativa di RQ3 sul dataset pulito: numeri, temi dei commenti, fonti.
 
-Legge data/rq3/clean/trials.csv, la codifica tematica dei commenti (data/rq3/temi.json), la
+Legge il dataset dei visitatori (data/rq3/visitors.jsonl), la codifica tematica dei commenti (data/rq3/temi.json), la
 codifica frase per frase delle voci Wikipedia e dei testi del museo
 (data/wiki/haum_codifica.jsonl) e i testi generati (domande per condizione).
 Scrive results/rq3_summary.json.
@@ -9,7 +9,6 @@ diff = voto della personalizzata - voto del flat. Intervalli al 95% con bootstra
 visitatori (le opere di uno stesso visitatore restano insieme).
 """
 import argparse
-import csv
 import json
 from collections import defaultdict
 from pathlib import Path
@@ -17,6 +16,7 @@ from pathlib import Path
 import numpy as np
 
 from museumbot.common.config import ROOT
+from museumbot.rq3_visitors.dataset import DATASET, load
 
 RQ3 = ROOT / "data" / "rq3"
 WIKI = ROOT / "data" / "wiki"
@@ -25,16 +25,6 @@ CATS = ["explorer", "facilitator", "experience_seeker", "professional_hobbyist",
 CODES = {"V": "si_vede", "S": "storia", "I": "interpretazione", "A": "artista_contesto",
          "P": "collocazione_fortuna"}
 SOGLIA_MASSA = 4  # visitatori diversi perche' un tema sia "di massa"
-
-
-def load_trials(path: Path) -> list[dict]:
-    """Righe di trials.csv con i voti come numeri."""
-    with open(path, newline="") as f:
-        rows = list(csv.DictReader(f))
-    for r in rows:
-        for k in ("rating_personal", "rating_comparison", "diff", "position", "personal_guide"):
-            r[k] = int(r[k])
-    return rows
 
 
 def esiti(diffs) -> dict:
@@ -255,19 +245,17 @@ def _artwork_id(title: str, ids: set[str]) -> str:
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--trials", type=Path, default=RQ3 / "clean" / "trials.csv")
+    ap.add_argument("--dataset", type=Path, default=DATASET)
     ap.add_argument("--temi", type=Path, default=RQ3 / "temi.json")
     ap.add_argument("--out", type=Path, default=OUT)
     args = ap.parse_args()
-    rows = load_trials(args.trials)
+    rows, sessions = load(args.dataset)
     artworks = {r["artwork_id"] for r in rows}
     gens = []
     for f in ("haum_generations.jsonl", "haum2_generations.jsonl"):
         for g in load_jsonl(WIKI / f):
             gens.append({**g, "artwork_id": _artwork_id(g["title"], artworks)})
     statements = json.loads(args.temi.read_text())["affermazioni"]
-    with open(args.trials.parent / "sessions.csv", newline="") as f:
-        sessions = list(csv.DictReader(f))
     res = summarize(rows, sessions, statements, load_jsonl(WIKI / "haum_codifica.jsonl"), gens, artworks)
     args.out.write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n")
     print(f"prove {res['totale']['prove']}, visitatori {res['totale']['visitatori']}: scritto {args.out}")

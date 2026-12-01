@@ -1,0 +1,149 @@
+{
+ "readme": "Codifica tematica dei commenti e delle trascrizioni di RQ3 (data/rq3/visitors.jsonl). Una riga per affermazione. guida: la guida di cui si parla, gia' tradotta da 'prima/seconda' in personal/flat con personal_guide del dataset (null = generale o entrambe). segno: +1 a favore della guida, -1 contro, null senza giudizio. Le note dell'operatore sono parafrasi, non citazioni.",
+ "temi": {
+  "vicino_al_quadro": "la guida parla di piu' di cio' che si vede (segno +1) o troppo di contorno e contesto (segno -1)",
+  "piu_informazioni": "la guida da' piu' fatti e dettagli (+1) o troppo pochi (-1)",
+  "unire": "le due guide si completano: andrebbero unite o valeva la pena sentirle tutte e due",
+  "generale_poi_dettaglio": "prima l'opera intera o il contesto breve, poi i dettagli",
+  "interpretazione_imposta": "la guida giudica o impone un'interpretazione (-1) o lascia interpretare (+1)",
+  "racconto": "la guida racconta una storia coinvolgente (+1)",
+  "domande": "domande e inviti a guardare: coinvolgono (+1) o infastidiscono (-1)",
+  "riferimenti_assenti": "rimandi a opere che non si vedono o simboli non spiegati",
+  "emozioni": "la guida punta sulle emozioni o sull'atmosfera (+1 se piace, -1 se no)",
+  "goethe": "la poesia di Goethe nel flat di Aurora",
+  "voce_accento": "accento inglese della voce sintetica",
+  "voce_ritmo": "pause e velocita' della voce",
+  "guide_simili": "le due guide sembravano poco diverse",
+  "scelta_facile": "facile scegliere le categorie",
+  "scelta_difficile": "difficile scegliere le categorie, o categorie poco distinte"
+ },
+ "affermazioni": [
+  {"session_id": "zxut5q", "artwork_id": null, "tema": "voce_accento", "guida": null, "segno": null, "nota": "si sente un accento, alcune parole pronunciate diversamente"},
+  {"session_id": "zxut5q", "artwork_id": null, "tema": "unire", "guida": null, "segno": null, "nota": "non ne vorrei sentire solo una: insieme danno ancora piu' informazioni"},
+  {"session_id": "zxut5q", "artwork_id": null, "tema": "generale_poi_dettaglio", "guida": null, "segno": null, "nota": "audioguida di un castello: informazione generale, poi 'piu' informazioni' per i dettagli"},
+  {"session_id": "zxut5q", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "ho saputo rispondere bene"},
+
+  {"session_id": "qe1301", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "molte possibilita' di scelta, andava bene"},
+  {"session_id": "qe1301", "artwork_id": null, "tema": "voce_ritmo", "guida": null, "segno": null, "nota": "a volte pause troppo lunghe fra le parole"},
+  {"session_id": "qe1301", "artwork_id": null, "tema": "voce_accento", "guida": null, "segno": null, "nota": "accento inglese anche parlando tedesco, a tratti distraeva"},
+  {"session_id": "qe1301", "artwork_id": "the-girl-with-the-wine-glass", "tema": "vicino_al_quadro", "guida": "flat", "segno": 1, "nota": "la personalizzata sul rapporto fra le persone, il flat sul limone e sul bicchiere, per me piu' interessante"},
+  {"session_id": "qe1301", "artwork_id": null, "tema": "unire", "guida": null, "segno": null, "nota": "la cosa migliore sarebbe mescolare le due audioguide (esempio: la Ragazza)"},
+  {"session_id": "qe1301", "artwork_id": null, "tema": "generale_poi_dettaglio", "guida": null, "segno": null, "nota": "un breve contesto (importanza, anno, perche' e' qui), poi entrare nel dipinto"},
+
+  {"session_id": "ujakv7", "artwork_id": "aurora", "tema": "vicino_al_quadro", "guida": "flat", "segno": -1, "nota": "il flat non parla solo del quadro ma anche del pittore, troppo"},
+  {"session_id": "ujakv7", "artwork_id": "aurora", "tema": "goethe", "guida": "flat", "segno": -1, "nota": "in piu' con la poesia"},
+
+  {"session_id": "fjlq2w", "artwork_id": "the-dying-cleopatra", "tema": "voce_accento", "guida": null, "segno": null, "nota": "nomi pronunciati in modo diverso, Rosso con accento inglese"},
+  {"session_id": "fjlq2w", "artwork_id": "aurora", "tema": "goethe", "guida": "flat", "segno": -1, "nota": "sembrava inutilmente lungo per la poesia"},
+  {"session_id": "fjlq2w", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "facili da scegliere, ci si e' ritrovato"},
+  {"session_id": "fjlq2w", "artwork_id": null, "tema": "voce_ritmo", "guida": null, "segno": null, "nota": "vorrebbe pause piu' lunghe fra le frasi quando cambia argomento"},
+  {"session_id": "fjlq2w", "artwork_id": null, "tema": "voce_accento", "guida": null, "segno": null, "nota": "accento inglese, soprattutto nei nomi, crescente su Cleopatra"},
+
+  {"session_id": "mzoiec", "artwork_id": "the-girl-with-the-wine-glass", "tema": "piu_informazioni", "guida": "personal", "segno": 1, "nota": "la personalizzata ha piu' informazioni e lascia piu' tempo per guardare"},
+  {"session_id": "mzoiec", "artwork_id": "the-girl-with-the-wine-glass", "tema": "voce_ritmo", "guida": "flat", "segno": -1, "nota": "il flat all'inizio e' piuttosto veloce"},
+  {"session_id": "mzoiec", "artwork_id": "aurora", "tema": "goethe", "guida": "flat", "segno": 1, "nota": "la citazione di Goethe alla fine e' un dettaglio riuscito"},
+  {"session_id": "mzoiec", "artwork_id": "the-dying-cleopatra", "tema": "emozioni", "guida": "personal", "segno": null, "nota": "la personalizzata e' piu' drammatica ed emotiva"},
+  {"session_id": "mzoiec", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "abbastanza facile, descritto bene"},
+
+  {"session_id": "cgofvw", "artwork_id": "aurora", "tema": "vicino_al_quadro", "guida": "personal", "segno": 1, "nota": "la personalizzata e' piu' vicina al quadro; il flat non dice niente della figura che si vede"},
+  {"session_id": "cgofvw", "artwork_id": "portrait-of-a-family", "tema": "vicino_al_quadro", "guida": "personal", "segno": 1, "nota": "la personalizzata e' piu' vicina all'opera"},
+  {"session_id": "cgofvw", "artwork_id": "judith-with-the-head-of-holofernes", "tema": "vicino_al_quadro", "guida": "flat", "segno": null, "nota": "eccezione: all'ultima opera interessava di piu' il contesto, e sceglie il flat"},
+  {"session_id": "cgofvw", "artwork_id": null, "tema": "vicino_al_quadro", "guida": null, "segno": null, "nota": "sceglie in generale quella piu' vicina al quadro; le guide potrebbero soffermarsi ancora di piu' su cio' che e' rappresentato"},
+  {"session_id": "cgofvw", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "scegliere e' stato facile"},
+  {"session_id": "cgofvw", "artwork_id": null, "tema": "voce_accento", "guida": null, "segno": null, "nota": "cadenza inglese in una delle due"},
+
+  {"session_id": "jq4q04", "artwork_id": "the-dying-cleopatra", "tema": "domande", "guida": "personal", "segno": 1, "nota": "la personalizzata coinvolge con domande, suona piu' cordiale; il flat e' piu' sobrio"},
+  {"session_id": "jq4q04", "artwork_id": "portrait-of-a-family", "tema": "guide_simili", "guida": null, "segno": null, "nota": "sul Rembrandt le due guide erano molto simili"},
+  {"session_id": "jq4q04", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "ha trovato dove collocarsi"},
+
+  {"session_id": "cdq93g", "artwork_id": "the-dying-cleopatra", "tema": "emozioni", "guida": "personal", "segno": null, "nota": "personalizzata: piu' sentimento; flat: piu' fatti e informazioni sull'artista"},
+  {"session_id": "cdq93g", "artwork_id": null, "tema": "emozioni", "guida": null, "segno": null, "nota": "una guida suscita emozioni, l'altra da' fatti: dipende dal quadro"},
+  {"session_id": "cdq93g", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "e' stato facile scegliere"},
+
+  {"session_id": "scdpaq", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "buona categorizzazione, una lo descriveva bene"},
+  {"session_id": "scdpaq", "artwork_id": "the-dying-cleopatra", "tema": "racconto", "guida": "flat", "segno": 1, "nota": "il flat entra subito nel vivo e racconta una storia, molto coinvolgente"},
+  {"session_id": "scdpaq", "artwork_id": "the-dying-cleopatra", "tema": "interpretazione_imposta", "guida": "flat", "segno": -1, "nota": "ma forse troppa interpretazione, meno oggettivo"},
+  {"session_id": "scdpaq", "artwork_id": null, "tema": "interpretazione_imposta", "guida": null, "segno": null, "nota": "vuole una storia che resti oggettiva: e' un compromesso"},
+
+  {"session_id": "6youru", "artwork_id": "the-girl-with-the-wine-glass", "tema": "piu_informazioni", "guida": "personal", "segno": 1, "nota": "nella personalizzata i tanti dettagli citati"},
+
+  {"session_id": "2646hr", "artwork_id": "the-girl-with-the-wine-glass", "tema": "piu_informazioni", "guida": "personal", "segno": -1, "nota": "alla personalizzata mancano la luce e il pittore; si ferma su cose irrilevanti"},
+  {"session_id": "2646hr", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "categorie ben distinte"},
+
+  {"session_id": "is449e", "artwork_id": "the-girl-with-the-wine-glass", "tema": "piu_informazioni", "guida": "personal", "segno": 1, "nota": "la personalizzata ha piu' informazioni (riferito dall'operatore)"},
+  {"session_id": "is449e", "artwork_id": "the-girl-with-the-wine-glass", "tema": "domande", "guida": "flat", "segno": -1, "nota": "il flat fa troppe domande (riferito dall'operatore)"},
+
+  {"session_id": "44x0vx", "artwork_id": null, "tema": "emozioni", "guida": null, "segno": 1, "nota": "esperienza diversa, guidati a guardare i quadri in modi diversi"},
+
+  {"session_id": "dyu9bg", "artwork_id": null, "tema": "vicino_al_quadro", "guida": null, "segno": null, "nota": "ogni volta la colpisce di piu' quella riferita direttamente al quadro, non quella con troppe informazioni di contorno"},
+
+  {"session_id": "oodswo", "artwork_id": null, "tema": "voce_ritmo", "guida": null, "segno": null, "nota": "il parlato poteva essere piu' veloce"},
+  {"session_id": "oodswo", "artwork_id": null, "tema": "guide_simili", "guida": null, "segno": null, "nota": "nessuna differenza enorme fra le due versioni"},
+
+  {"session_id": "9p0r1b", "artwork_id": "the-girl-with-the-wine-glass", "tema": "piu_informazioni", "guida": "personal", "segno": 1, "nota": "la personalizzata da' piu' fatti (riferito dall'operatore)"},
+  {"session_id": "9p0r1b", "artwork_id": "the-girl-with-the-wine-glass", "tema": "unire", "guida": null, "segno": null, "nota": "avrebbe preferito un mix delle due"},
+  {"session_id": "9p0r1b", "artwork_id": "the-girl-with-the-wine-glass", "tema": "interpretazione_imposta", "guida": null, "segno": null, "nota": "vuole i fatti ma dare lui il significato, con una guida che lo indirizzi senza imporre l'interpretazione"},
+
+  {"session_id": "9ad18s", "artwork_id": "the-girl-with-the-wine-glass", "tema": "emozioni", "guida": "personal", "segno": 1, "nota": "la personalizzata ha un'atmosfera piu' cupa, scelta meglio"},
+  {"session_id": "9ad18s", "artwork_id": "the-dying-cleopatra", "tema": "racconto", "guida": "flat", "segno": 1, "nota": "il flat piu' avvincente, si collega meglio guardando il quadro"},
+
+  {"session_id": "m3p4yx", "artwork_id": "the-girl-with-the-wine-glass", "tema": "piu_informazioni", "guida": "personal", "segno": -1, "nota": "il flat racconta piu' fatti; la personalizzata dice poco dell'artista (riferito dall'operatore)"},
+  {"session_id": "m3p4yx", "artwork_id": "the-girl-with-the-wine-glass", "tema": "emozioni", "guida": "personal", "segno": -1, "nota": "la personalizzata troppo legata all'emozione, cerca di trascinarti (riferito dall'operatore)"},
+
+  {"session_id": "tyetwa", "artwork_id": "aurora", "tema": "piu_informazioni", "guida": "flat", "segno": 1, "nota": "il flat come contenuto le e' piaciuto di piu': la mitologia"},
+
+  {"session_id": "zk9nrd", "artwork_id": "aurora", "tema": "voce_ritmo", "guida": "flat", "segno": -1, "nota": "la voce del flat le sembra piu' veloce e stressante, quella della personalizzata piu' calma"},
+
+  {"session_id": "h7v6kx", "artwork_id": "aurora", "tema": "vicino_al_quadro", "guida": "personal", "segno": 1, "nota": "la personalizzata entra nel dettaglio di cio' che rappresenta il quadro: la persona a sinistra, l'edificio in basso a destra"},
+  {"session_id": "h7v6kx", "artwork_id": "aurora", "tema": "goethe", "guida": "flat", "segno": -1, "nota": "il flat ambiguo e poetico, con la poesia"},
+
+  {"session_id": "tapn00", "artwork_id": "the-girl-with-the-wine-glass", "tema": "piu_informazioni", "guida": "personal", "segno": 1, "nota": "il flat lo conosceva gia'; la personalizzata apre prospettive nuove"},
+  {"session_id": "tapn00", "artwork_id": "the-girl-with-the-wine-glass", "tema": "unire", "guida": null, "segno": null, "nota": "combinare le due per il quadro completo"},
+
+  {"session_id": "qz12x0", "artwork_id": "the-girl-with-the-wine-glass", "tema": "interpretazione_imposta", "guida": "flat", "segno": -1, "nota": "il flat dice quanto e' bello il quadro; vuole scoprirlo da se'; la personalizzata giudica meno"},
+  {"session_id": "qz12x0", "artwork_id": "aurora", "tema": "goethe", "guida": "flat", "segno": -1, "nota": "Goethe e' un'interpretazione imposta del quadro"},
+  {"session_id": "qz12x0", "artwork_id": "aurora", "tema": "interpretazione_imposta", "guida": "personal", "segno": 1, "nota": "la personalizzata piu' oggettiva, con riferimenti storico-artistici chiari"},
+  {"session_id": "qz12x0", "artwork_id": "portrait-of-a-family", "tema": "domande", "guida": "personal", "segno": -1, "nota": "nella personalizzata da' fastidio il 'guarda adesso qui'"},
+  {"session_id": "qz12x0", "artwork_id": "portrait-of-a-family", "tema": "riferimenti_assenti", "guida": "personal", "segno": -1, "nota": "il confronto con la Sposa ebrea non serve se non la si conosce"},
+  {"session_id": "qz12x0", "artwork_id": "portrait-of-a-family", "tema": "emozioni", "guida": "flat", "segno": null, "nota": "il flat porta tutto sul piano personale ed emotivo, forse per qualcun altro"},
+  {"session_id": "qz12x0", "artwork_id": "judith-with-the-head-of-holofernes", "tema": "interpretazione_imposta", "guida": "flat", "segno": -1, "nota": "il flat racconta la storia (chi la conosce stacca) e giudica: preferisce l'oggettivita'"},
+  {"session_id": "qz12x0", "artwork_id": null, "tema": "unire", "guida": null, "segno": null, "nota": "tutte e due avevano qualcosa di interessante, valeva la pena sentirle entrambe"},
+  {"session_id": "qz12x0", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "e' stato facile scegliere"},
+
+  {"session_id": "snnp09", "artwork_id": "the-dying-cleopatra", "tema": "vicino_al_quadro", "guida": "flat", "segno": 1, "nota": "il flat parla del soggetto; la personalizzata di tecniche e artista"},
+  {"session_id": "snnp09", "artwork_id": "the-dying-cleopatra", "tema": "unire", "guida": null, "segno": null, "nota": "vorrebbe le due in una guida piu' lunga, di due minuti"},
+  {"session_id": "snnp09", "artwork_id": "portrait-of-a-family", "tema": "vicino_al_quadro", "guida": "flat", "segno": 1, "nota": "il flat dice di piu' su cosa succede nel dipinto; della personalizzata piacciono le pennellate"},
+  {"session_id": "snnp09", "artwork_id": "judith-with-the-head-of-holofernes", "tema": "vicino_al_quadro", "guida": "personal", "segno": 1, "nota": "la personalizzata descrive di piu' cosa succede; del flat piace l'inizio sulla storia biblica"},
+  {"session_id": "snnp09", "artwork_id": "the-girl-with-the-wine-glass", "tema": "unire", "guida": null, "segno": null, "nota": "unite sarebbero state perfette"},
+  {"session_id": "snnp09", "artwork_id": null, "tema": "scelta_difficile", "guida": null, "segno": null, "nota": "difficile scegliere"},
+
+  {"session_id": "keamg8", "artwork_id": "judith-with-the-head-of-holofernes", "tema": "racconto", "guida": "flat", "segno": 1, "nota": "il flat racconta la storia che porta alla decapitazione"},
+
+  {"session_id": "9oudwc", "artwork_id": "the-girl-with-the-wine-glass", "tema": "piu_informazioni", "guida": "personal", "segno": 1, "nota": "la personalizzata spiega il significato del quadro oggi, il francobollo"},
+  {"session_id": "9oudwc", "artwork_id": null, "tema": "unire", "guida": null, "segno": null, "nota": "una per la tecnica, l'altra per la storia: unite sarebbe la guida ideale"},
+  {"session_id": "9oudwc", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "molto facili da scegliere"},
+
+  {"session_id": "tfhvt3", "artwork_id": "the-girl-with-the-wine-glass", "tema": "riferimenti_assenti", "guida": null, "segno": -1, "nota": "lo stemma della Temperanza andrebbe spiegato, da solo non lo riconosce"},
+  {"session_id": "tfhvt3", "artwork_id": "the-girl-with-the-wine-glass", "tema": "unire", "guida": null, "segno": null, "nota": "tutte e due hanno i loro vantaggi, anche se sugli agrumi si contraddicono"},
+  {"session_id": "tfhvt3", "artwork_id": "the-girl-with-the-wine-glass", "tema": "interpretazione_imposta", "guida": null, "segno": null, "nota": "la guida deve aprire il quadro e dare spunti per una storia da continuare da se'"},
+
+  {"session_id": "jxgtc0", "artwork_id": "judith-with-the-head-of-holofernes", "tema": "vicino_al_quadro", "guida": "flat", "segno": 1, "nota": "il flat entra meglio in cio' che succede nel quadro"},
+  {"session_id": "jxgtc0", "artwork_id": "judith-with-the-head-of-holofernes", "tema": "riferimenti_assenti", "guida": "personal", "segno": -1, "nota": "la personalizzata, sulla tecnica, rimanda a quadri che qui non ci sono: diventa astratto"},
+
+  {"session_id": "qdu4mm", "artwork_id": "aurora", "tema": "piu_informazioni", "guida": "personal", "segno": 1, "nota": "la personalizzata piu' dettagliata, piu' chiara, piu' a fondo"},
+  {"session_id": "qdu4mm", "artwork_id": null, "tema": "scelta_facile", "guida": null, "segno": null, "nota": "facile scegliere"},
+
+  {"session_id": "u5oi3e", "artwork_id": "the-girl-with-the-wine-glass", "tema": "guide_simili", "guida": null, "segno": null, "nota": "sul Vermeer le due guide molto simili"},
+
+  {"session_id": "vd92rm", "artwork_id": "aurora", "tema": "racconto", "guida": "flat", "segno": 1, "nota": "il flat e' una storia raccontata attraverso le cose che si vedono"},
+  {"session_id": "vd92rm", "artwork_id": "aurora", "tema": "vicino_al_quadro", "guida": "personal", "segno": -1, "nota": "la personalizzata comincia con le misure del quadro: noioso"},
+  {"session_id": "vd92rm", "artwork_id": null, "tema": "scelta_difficile", "guida": null, "segno": null, "nota": "professional_hobbyist non distingue chi studia da chi lavora nel campo"},
+  {"session_id": "vd92rm", "artwork_id": null, "tema": "voce_accento", "guida": null, "segno": null, "nota": "accento, forse britannico, un po' disturbava"},
+
+  {"session_id": "kp8igf", "artwork_id": "the-girl-with-the-wine-glass", "tema": "generale_poi_dettaglio", "guida": "personal", "segno": 1, "nota": "la personalizzata fa vedere l'opera intera prima dei dettagli (riferito dall'operatore)"},
+  {"session_id": "kp8igf", "artwork_id": "the-dying-cleopatra", "tema": "vicino_al_quadro", "guida": "personal", "segno": -1, "nota": "la personalizzata parla di fatti invece che dell'opera (riferito dall'operatore)"},
+
+  {"session_id": "r56v63", "artwork_id": "the-girl-with-the-wine-glass", "tema": "piu_informazioni", "guida": "personal", "segno": 1, "nota": "la personalizzata e' piu' dettagliata (riferito dall'operatore)"},
+  {"session_id": "r56v63", "artwork_id": "the-dying-cleopatra", "tema": "vicino_al_quadro", "guida": "personal", "segno": -1, "nota": "la personalizzata solo sul background e non sull'immagine (riferito dall'operatore)"}
+ ]
+}

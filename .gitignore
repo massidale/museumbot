@@ -13,6 +13,13 @@ data/explore.duckdb
 rq3_app/audio/
 rq3_app/img/
 rq3_app/manifest.json
-data/rq3/
+data/rq3/*
+!data/rq3/visitors.jsonl
+!data/rq3/temi.json
+!data/rq3/temi_gemello.json
+!data/rq3/twin.jsonl
+!data/rq3/artworks_haum.json
+!data/rq3/haum_wikidata.json
+!data/rq3/haum_stops_wiki.json
 .wrangler/
 rq3_pages/.dev.vars

@@ -1,0 +1,4642 @@
+{
+ "readme": "Codifica tematica dei commenti del gemello LLM (data/rq3/twin.jsonl, ordine del visitatore, modi persona e neutral: 156 commenti), con i temi di data/rq3/temi.json e tre temi nuovi. Una riga per tema citato in un commento. guida: tradotta da Guida 1/2 in personal/flat con personal_guide. segno: +1 a favore della guida, -1 contro, null senza giudizio. Codifica fatta da Claude il 24/11/2026, da rileggere.",
+ "temi_nuovi": {
+  "adatta_a_me": "la guida corrisponde (+1) o no (-1) alla motivazione, al carattere o ai compagni descritti ('passt besser zu mir, weil ich...')",
+  "lezione": "la guida sembra una lezione o un catalogo: asciutta, distante, che insegna (-1)",
+  "enfasi": "la guida insiste su fama, importanza e superlativi (+1 se piace, -1 se no)"
+ },
+ "affermazioni": [
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "zxut5q",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qe1301",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "ujakv7",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "ujakv7",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "ujakv7",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "ujakv7",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "ujakv7",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "ujakv7",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "ujakv7",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "ujakv7",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "fjlq2w",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mzoiec",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cgofvw",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jq4q04",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "cdq93g",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "scdpaq",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "6youru",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "6youru",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "6youru",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "6youru",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "6youru",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "6youru",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "2646hr",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "2646hr",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "2646hr",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "2646hr",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "2646hr",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "2646hr",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "2646hr",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "2646hr",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "nv7x8b",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "nv7x8b",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "nv7x8b",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "nv7x8b",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "nv7x8b",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "nv7x8b",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "nv7x8b",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "nv7x8b",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "is449e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "is449e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "is449e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "is449e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "is449e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "is449e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "is449e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "mndv3z",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "44x0vx",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "dyu9bg",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "oodswo",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "9p0r1b",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9p0r1b",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9p0r1b",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9p0r1b",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "9p0r1b",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "9p0r1b",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "9p0r1b",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "9p0r1b",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "9p0r1b",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "9ad18s",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "m3p4yx",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "m3p4yx",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "m3p4yx",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "m3p4yx",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "m3p4yx",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "m3p4yx",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "m3p4yx",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "tyetwa",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "tyetwa",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "tyetwa",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "tyetwa",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "tyetwa",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "tyetwa",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "tyetwa",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zk9nrd",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zk9nrd",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "zk9nrd",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "zk9nrd",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zk9nrd",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "zk9nrd",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zk9nrd",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "zk9nrd",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "h7v6kx",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "47s8id",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "47s8id",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "47s8id",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "47s8id",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "47s8id",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "47s8id",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "47s8id",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "47s8id",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "47s8id",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "tapn00",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "tapn00",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "tapn00",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "tapn00",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "tapn00",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "tapn00",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "tapn00",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "tapn00",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "lezione",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qz12x0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "portrait-of-a-family",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "snnp09",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "keamg8",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "keamg8",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "keamg8",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "keamg8",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "keamg8",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "keamg8",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "keamg8",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "enfasi",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "9oudwc",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "tfhvt3",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "tfhvt3",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "tfhvt3",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "tfhvt3",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "tfhvt3",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "tfhvt3",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "tfhvt3",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "tfhvt3",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "jxgtc0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "jxgtc0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "jxgtc0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jxgtc0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "jxgtc0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "jxgtc0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "jxgtc0",
+   "artwork_id": "judith-with-the-head-of-holofernes",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "qdu4mm",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "qdu4mm",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "qdu4mm",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qdu4mm",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qdu4mm",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "qdu4mm",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "qdu4mm",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "qdu4mm",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "u5oi3e",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "vd92rm",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "vd92rm",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "personal",
+   "segno": -1
+  },
+  {
+   "session_id": "vd92rm",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "vd92rm",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "vd92rm",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "vd92rm",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "personal",
+   "segno": null
+  },
+  {
+   "session_id": "vd92rm",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "vd92rm",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "lezione",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "interpretazione_imposta",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "emozioni",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "kp8igf",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "vicino_al_quadro",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "interpretazione_imposta",
+   "guida": "flat",
+   "segno": -1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-girl-with-the-wine-glass",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "aurora",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "goethe",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "aurora",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": null
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "persona",
+   "tema": "adatta_a_me",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "piu_informazioni",
+   "guida": "flat",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "domande",
+   "guida": "personal",
+   "segno": 1
+  },
+  {
+   "session_id": "r56v63",
+   "artwork_id": "the-dying-cleopatra",
+   "mode": "neutral",
+   "tema": "racconto",
+   "guida": "personal",
+   "segno": 1
+  }
+ ]
+}

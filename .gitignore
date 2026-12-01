@@ -21,5 +21,7 @@ data/rq3/*
 !data/rq3/artworks_haum.json
 !data/rq3/haum_wikidata.json
 !data/rq3/haum_stops_wiki.json
+!data/rq3/museum_texts.jsonl
+!data/rq3/museum_guides.jsonl
 .wrangler/
 rq3_pages/.dev.vars

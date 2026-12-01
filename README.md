@@ -41,8 +41,8 @@ tests/             unit tests
 The museum study is in `data/rq3/visitors.jsonl`: one line per visitor session that was
 used, with the ratings for each artwork and the comments (written, or spoken and transcribed,
 with an Italian translation). There are no audio recordings, no device names and no times.
-The texts of the museum's own audio guide are not in the repository either, so
-`rq3_visitors.twin` cannot be run from a clone.
+The texts of the museum's own audio guide (the comparison guide) are in
+`data/rq3/museum_texts.jsonl`, in English and German.
 
 ## Setup
 
